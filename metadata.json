@@ -1,0 +1,7 @@
+{
+  "name": "Superhuman AI Sales Coach",
+  "description": "A real-time 'Wingman' for sales calls that listens to your conversations and provides instant coaching, objection handling, and powerful counter-arguments to help you close more deals.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
